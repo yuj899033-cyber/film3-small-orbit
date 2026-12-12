@@ -1,6 +1,6 @@
 # Ouroboros
 
-[`prompt.md`](prompt.md) 向一个编码 agent 提出「Ouroboros」任务：用单个自包含的 three.js HTML 文件，做一段 30 秒、无缝循环的无限缩放。镜头永远向内俯冲，穿过七个世界，每一个都嵌在前一个里面：
+[`prompt.md`](prompt.md) 向你的 agent 提出「Ouroboros」任务：用单个自包含的 three.js html 文件，做一段 30 秒、无缝循环的无限缩放。镜头永远向内俯冲，穿过七个世界，每一个都嵌在前一个里面：
 - 一颗托在孩童手掌中的玻璃弹珠
 - 弹珠里的旋涡星系
 - 一个太阳系，然后是一颗蓝色星球
